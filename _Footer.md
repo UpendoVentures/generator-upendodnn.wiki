@@ -1,1 +1,1 @@
-This project is owned and maintained by [Upendo Ventures, LLC](https://upendoventures.com/What/CMS/DNN]  
+This project is owned and maintained by [Upendo Ventures, LLC](https://upendoventures.com/What/CMS/DNN)  
