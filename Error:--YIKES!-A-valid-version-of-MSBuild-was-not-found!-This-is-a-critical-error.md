@@ -1,5 +1,12 @@
+# Error Message  
+
+`YIKES! A valid version of MSBuild was not found! This is a critical error... :(`  
+
+## Background  
 This is a known error message.  This solution and its respective projects are all dependent on using MSBuild.  
-Excerpt from the README:
+
+## Solution  
+Excerpt from the README:  
 
 You also need to install the latest version of MSBuild if you don't already have it installed.
 
