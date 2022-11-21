@@ -11,3 +11,19 @@ Here are some resources for those of you who would like to help build and iterat
 First, get to know how to [write a Yeoman generator](https://yeoman.io/authoring/).  
 
 Next, [install this generator](https://github.com/UpendoVentures/generator-upendodnn#installation).  
+
+Finally, if you want to test the code you're writing - and you should - then, use the command prompt to navigate to the root folder where the generator project is in your file system.  Your command to get to the root folder might look like the example below.  
+
+**Command**  
+```  
+cd C:\MyStuff\UpendoDnnGenerator\source-code\  
+```  
+
+Once you're there and you confirm this is the correct working directory, you will run the next command.  You should see a `project.json` in the same root folder, and the first line of real code in that file should `"name": "generator-upendodnn"`.  
+
+**Command**  
+```  
+npm link  
+```  
+
+That's it!  The next time you run the `yo upendodnn` command, you should see your updates and/or errors to debug because of your updates.  :) 
