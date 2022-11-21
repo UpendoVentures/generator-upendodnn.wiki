@@ -14,7 +14,9 @@ First, get to know how to [write a Yeoman generator](https://yeoman.io/authoring
 
 Next, [install this generator](https://github.com/UpendoVentures/generator-upendodnn#installation).  
 
-Finally, if you want to test the code you're writing - and you should - then, use the command prompt to navigate to the root folder where the generator project is in your file system.  Your command to get to the root folder might look like the example below.  
+Now, you'll want to use your normal cloning technique to clone the repository to your development computer.  
+
+Finally, if you want to test the code you're writing - and you should - then, use the command prompt to navigate to the root folder where the generator project has been cloned in your file system.  Your command to get to the root folder might look like the example below.  
 
 **Command**  
 ```  
