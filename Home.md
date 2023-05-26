@@ -23,7 +23,7 @@ Finally, if you want to test the code you're writing - and you should - then, us
 cd C:\MyStuff\UpendoDnnGenerator\source-code\  
 ```  
 
-Once you're there and you confirm this is the correct working directory, you will run the next command.  You should see a `project.json` in the same root folder, and the first line of real code in that file should `"name": "generator-upendodnn"`.  
+Once you're there and you confirm this is the correct working directory, you will run the next command.  You should see a `package.json` in the same root folder, and the first line of real code in that file should `"name": "generator-upendodnn"`.  
 
 **Command**  
 ```  
