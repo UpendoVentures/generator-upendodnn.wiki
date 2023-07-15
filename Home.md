@@ -31,3 +31,9 @@ npm link
 ```  
 
 That's it!  The next time you run the `yo upendodnn` command, you should see your updates and/or errors to debug because of your updates.  :) 
+
+## Frequently Asked Questions  
+
+### What generators are installed already?  
+
+To view a list of the generators you have installed, run the following command:  `yo --generators`  
