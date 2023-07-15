@@ -37,3 +37,7 @@ That's it!  The next time you run the `yo upendodnn` command, you should see you
 ### What generators are installed already?  
 
 To view a list of the generators you have installed, run the following command:  `yo --generators`  
+
+### Troubleshooting Random Errors with Yeoman  
+
+If you're running into weird issues with Yeoman, you can run the following command to troubleshoot it:  `yo doctor`  
