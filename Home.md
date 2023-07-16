@@ -41,3 +41,11 @@ To view a list of the generators you have installed, run the following command: 
 ### Troubleshooting Random Errors with Yeoman  
 
 If you're running into weird issues with Yeoman, you can run the following command to troubleshoot it:  `yo doctor`  
+
+### Switching using `npm link` now throws errors, but worked before the link  
+
+When this happens, it's probably because you're using some older node dependencies.  Delete the `node_modules` folder in the generator source code folder where you're developing (e.g., C:\Work\Generator-UpendoDNN\source-code\node_modules\`).  It's sometimes necessary to reboot as well.  
+
+Next, using the command line, navigate back to the source code folder, and run the `npm install` command.  
+
+Once completed, in the command line window, you should now be able to navigate to your clean/test folder and the `yo upendodnn` command should work, and the running code should be the source code.  
