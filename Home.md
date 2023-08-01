@@ -49,3 +49,7 @@ When this happens, it's probably because you're using some older node dependenci
 Next, using the command line, navigate back to the source code folder, and run the `npm install` command.  
 
 Once completed, in the command line window, you should now be able to navigate to your clean/test folder and the `yo upendodnn` command should work, and the running code should be the source code.  
+
+### How do I debug the generator?  
+
+You're in luck... We have a [documentation article on how to debug](https://github.com/UpendoVentures/generator-upendodnn/wiki/How-to-Debug-Upendo-DNN-Generator), just for you!  :) 
