@@ -12,20 +12,20 @@ https://github.com/UpendoVentures/generator-upendodnn#readme
 The following types of DNN extensions are directly supported as generated projects in your DNN solution.  
 
 - **Solution Structure** - Use this first, if this is a new project and no solution exists yet. This contains all of the expected solution structure and the required dependencies for the build process.  
-- Authentication Provider - This is a great starting point for creating your own authentication provider to replace the default login in DNN.  
-- Library- If you need to build a library for anything, such as integrating with your own (or other) systems, new business logic layer, or any other DLL you need, this is where you may consider starting, unless it's a DLL that already has a project type below (e.g., scheduled job, HCC gateway, etc.).  
-- Library: Scheduled Job - Scheduled jobs can be very useful in DNN, and this project type helps you quickly build out your own scheduled job in DNN that can perform any kind of scheduled logic you can imagine writing in code.  
-- Module: MVC - Helps you build a module using the MVC development pattern.  
-- Module: MVC+SPA - If you wish to use Angular with the MVC development pattern, use this template. 
-- Module: SPA - There are options, based on your comfort and preference with one of the common SPA frameworks below, using the DNN SPA module development pattern.  
+- **Authentication Provider** - This is a great starting point for creating your own authentication provider to replace the default login in DNN.  
+- **Library** - If you need to build a library for anything, such as integrating with your own (or other) systems, new business logic layer, or any other DLL you need, this is where you may consider starting, unless it's a DLL that already has a project type below (e.g., scheduled job, HCC gateway, etc.).  
+- **Library: Scheduled Job** - Scheduled jobs can be very useful in DNN, and this project type helps you quickly build out your own scheduled job in DNN that can perform any kind of scheduled logic you can imagine writing in code.  
+- **Module: MVC** - Helps you build a module using the MVC development pattern.  
+- **Module: MVC+SPA** - If you wish to use Angular with the MVC development pattern, use this template. 
+- **Module: SPA** - There are options, based on your comfort and preference with one of the common SPA frameworks below, using the DNN SPA module development pattern.  
   - Angular  
   - ReactJS  
   - Vue 2  
   - Vue 3  
-- Module: Webforms - This is the most common type of module, historically.  
-- Persona Bar - [This template does not work at this time](https://github.com/UpendoVentures/generator-upendodnn/issues/278).  
-- Theme Object - Also known as a skin object, based on webforms.  
-- Hotcakes Commerce - If your project is using HCC, there's a template for that too!  
+- **Module: Webforms** - This is the most common type of module, historically.  
+- **Persona Bar** - [This template does not work at this time](https://github.com/UpendoVentures/generator-upendodnn/issues/278).  
+- **Theme Object** - Also known as a skin object, based on webforms.  
+- **Hotcakes Commerce** - If your project is using HCC, there's a template for that too!  
   - [Action Delegate Integration](https://hotcakescommerce.zendesk.com/hc/en-us/articles/204725949-Example-Action-Delegate-Pipeline-Integration-Project)  
   - [Credit Card Gateway](https://hotcakescommerce.zendesk.com/hc/en-us/articles/204725919-Example-Payment-Gateway-Project)  
   - [Gift Card Gateway](https://hotcakescommerce.zendesk.com/hc/en-us/articles/205426385-Custom-Gift-Card-Gateway-Example)  
