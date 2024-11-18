@@ -23,7 +23,7 @@ The following types of DNN extensions are directly supported as generated projec
   - Vue 2  
   - Vue 3  
 - **Module: Webforms** - This is the most common type of module, historically.  
-- **Persona Bar** - [This template does not work at this time](https://github.com/UpendoVentures/generator-upendodnn/issues/278).  
+- **Persona Bar** - Based on VueJS.  
 - **Theme Object** - Also known as a skin object, based on webforms.  
 - **Hotcakes Commerce** - If your project is using HCC, there's a template for that too!  
   - [Action Delegate Integration](https://hotcakescommerce.zendesk.com/hc/en-us/articles/204725949-Example-Action-Delegate-Pipeline-Integration-Project)  
